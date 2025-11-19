@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BackpropagationAct", "BackpropagationAct\BackpropagationAct.csproj", "{D047CBC7-4141-471A-BDBE-999E17DABACF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D047CBC7-4141-471A-BDBE-999E17DABACF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D047CBC7-4141-471A-BDBE-999E17DABACF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D047CBC7-4141-471A-BDBE-999E17DABACF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D047CBC7-4141-471A-BDBE-999E17DABACF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6D1D2DAB-7EA7-434E-A647-DF80770F2858}
+	EndGlobalSection
+EndGlobal
